@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Múltiplos en Equilibrio</title>
+<style>
+  body {
+    font-family: 'Comic Sans MS', sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #5ab3ff, #1b4b91);
+    background-image: radial-gradient(#fff 1px, transparent 1px),
+                      radial-gradient(#fff 1px, transparent 1px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    color: #fff;
+  }
+
+  header {
+    text-align: center;
+    background-color: #004aad;
+    padding: 20px;
+    color: #fff;
+  }
+
+  h1 {
+    font-size: 2em;
+    text-shadow: 2px 2px #222;
+  }
+
+  nav {
+    text-align: center;
+    background-color: #007bff;
+    padding: 15px;
+  }
+
+  nav button {
+    margin: 5px;
+    background: #ffcc00;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  nav button:hover {
+    background: #ffd633;
+    transform: scale(1.1);
+  }
+
+  section {
+    display: none;
+    padding: 20px;
+    animation: fadeIn 0.5s;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .active {
+    display: block;
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  img.jenga {
+    display: block;
+    margin: 20px auto;
+    width: 150px;
+  }
+
+  .mimo {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 120px;
+    text-align: center;
+  }
+
+  .mimo img {
+    width: 100px;
+  }
+
+  .mimo p {
+    background: #fff;
+    color: #000;
+    border-radius: 10px;
+    padding: 5px;
+    font-size: 0.8em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎲 Múltiplos en Equilibrio 🎲</h1>
+  <p>Aprender el Mínimo Común Múltiplo puede ser tan divertido como mantener el equilibrio en el Jenga</p>
+</header>
+
+<nav>
+  <button onclick="mostrar('quees')">¿Qué es?</button>
+  <button onclick="mostrar('integrantes')">Integrantes</button>
+  <button onclick="mostrar('nivel')">Nivel Educativo</button>
+  <button onclick="mostrar('pensamiento')">Pensamiento Matemático</button>
+  <button onclick="mostrar('objetivos')">Objetivos</button>
+  <button onclick="mostrar('estructura')">Estructura Física</button>
+  <button onclick="mostrar('manual')">Manual de Instrucciones</button>
+</nav>
+
+<div class="contenedor">
+
+  <section id="quees" class="active">
+    <h2>¿Qué es "Múltiplos en Equilibrio"?</h2>
+    <p>Combina dos ideas centrales: el tema matemático de los múltiplos y el equilibrio del juego Jenga. El objetivo es fortalecer el aprendizaje del Mínimo Común Múltiplo (MCM) de forma divertida y práctica.</p>
+    <p>El equilibrio representa la dinámica del juego, que requiere mantener la estabilidad al retirar y colocar bloques. Así, aprender y jugar van de la mano.</p>
+  </section>
+
+  <section id="integrantes">
+    <h2>Integrantes</h2>
+    <ul>
+      <li>Helen Saray Zuluaga Rodrígues</li>
+      <li>Angie Katherine Navarro Marín</li>
+      <li>Gabriela Alejo Blanco</li>
+      <li>Cristhian Adrián Montañez Tabares</li>
+    </ul>
+  </section>
+
+  <section id="nivel">
+    <h2>Nivel Educativo</h2>
+    <p>El juego está dirigido a estudiantes de sexto y séptimo grado, con el propósito de fortalecer el aprendizaje del Mínimo Común Múltiplo (MCM) de manera práctica, divertida e interactiva.</p>
+    <p>Fomenta el pensamiento lógico, el trabajo en equipo y la resolución de problemas, convirtiendo el aprendizaje matemático en una experiencia significativa y participativa.</p>
+  </section>
+
+  <section id="pensamiento">
+    <h2>Pensamiento Matemático</h2>
+    <ul>
+      <li><strong>Pensamiento Numérico:</strong> Los estudiantes calculan el MCM trabajando con múltiplos y divisores.</li>
+      <li><strong>Pensamiento Variacional:</strong> Se reconocen patrones y regularidades en los múltiplos, comprendiendo cómo varían.</li>
+      <li><strong>Pensamiento Aleatorio:</strong> Las tarjetas se eligen al azar, introduciendo el concepto de probabilidad simple.</li>
+    </ul>
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos</h2>
+    <p><strong>Objetivo general:</strong> Favorecer el aprendizaje del MCM mediante una dinámica lúdica que combine cálculo, estrategia y concentración.</p>
+    <p><strong>Objetivos específicos:</strong></p>
+    <ul>
+      <li>Diseñar actividades basadas en el cálculo del MCM para comprender y aplicar el concepto.</li>
+      <li>Promover el razonamiento lógico y la resolución de problemas.</li>
+      <li>Fomentar la colaboración, comunicación y aprendizaje significativo mediante el trabajo en equipo.</li>
+    </ul>
+  </section>
+
+  <section id="estructura">
+    <h2>Estructura Física</h2>
+    <p>El juego contiene:</p>
+    <ul>
+      <li>54 piezas de madera numeradas con resultados de MCM.</li>
+      <li>Tarjetas laminadas con problemas matemáticos como “Un estudiante hace ejercicios cada 1 día y otro cada 3 días. ¿Cada cuántos días coinciden?”</li>
+      <li>Manual de instrucciones con las reglas del juego.</li>
+      <li>Todo presentado en una caja grande decorada.</li>
+    </ul>
+    <img class="jenga" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAQCAYAAADNo/U5AAAAFElEQVR42mNkYGD4z0AEYBxVSFQAAAtuAgDK/xs8AAAAAElFTkSuQmCC" alt="Jenga">
+  </section>
+
+  <section id="manual">
+    <h2>Manual de Instrucciones y Reglas</h2>
+    <ol>
+      <li>Armar la torre de Jenga como siempre.</li>
+      <li>Antes de sacar un bloque, tomar una carta.</li>
+      <li>Resolver el problema y calcular el MCM.</li>
+      <li>Buscar el bloque con ese número y retirarlo con cuidado.</li>
+      <li>El equipo con más aciertos gana cuando la torre cae.</li>
+    </ol>
+    <img class="jenga" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAQCAYAAADNo/U5AAAAFElEQVR42mNkYGD4z0AEYBxVSFQAAAtuAgDK/xs8AAAAAElFTkSuQmCC" alt="Jenga">
+  </section>
+
+</div>
+
+<div class="mimo">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAAV0lEQVR42mNgoAn8////RwYGBlE7xAiMYASaYURWiOCjQH4z1oBZY2kCo/EGkiQSCAXz5uZgzAIQ4QxR6QaBhZBwLzAAIzNgDZiGZqgEIgA6+0nKcB8yLDMq+QAAMjA7MhyfPFAAAAASUVORK5CYII=" alt="Mimo el ratón">
+  <p>🐭 ¡Soy Mimo! Recuerda mantener el equilibrio y calcular bien el MCM.</p>
+</div>
+
+<script>
+  function mostrar(id) {
+    const secciones = document.querySelectorAll('section');
+    secciones.forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
